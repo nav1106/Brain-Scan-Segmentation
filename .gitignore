@@ -1,0 +1,5 @@
+TestData/
+TrainingData/
+*.zip
+__pycache__/
+*.pdf
